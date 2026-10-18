@@ -11,4 +11,7 @@ class MemoryInfoPlugin {
   Future<DiskSpace> get diskSpace => _platform.diskSpace();
 
   Future<Memory> get memoryInfo => _platform.memoryInfo();
+
+  /// Broadcast stream of memory pressure events from the system.
+  Stream<MemoryPressureEvent> get onMemoryPressure => _platform.onMemoryPressure;
 }
