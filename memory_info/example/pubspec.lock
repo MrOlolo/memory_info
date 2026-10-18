@@ -115,11 +115,12 @@ packages:
     source: path
     version: "0.1.0"
   memory_info_platform_interface:
-    dependency: "direct overridden"
+    dependency: transitive
     description:
-      path: "../../memory_info_platform_interface"
-      relative: true
-    source: path
+      name: memory_info_platform_interface
+      sha256: f8933a7a96efd208076528ccfe843f35e66894b2396cc71ca7d454f101979fdf
+      url: "https://pub.dev"
+    source: hosted
     version: "0.1.0"
   meta:
     dependency: transitive
